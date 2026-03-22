@@ -1301,5 +1301,47 @@
         "linkDescription": "Vera's site",
         "description": "",
         "banner": "/baner-test.jpeg"
+    },
+    {
+        "id": "gardening",
+        "alt": "Gardening",
+        "title": "Gardening is a reward by itself",
+        "---mainImage": "",
+        "type": "photo",
+        "kind": "project",
+        "genre": "lending",
+        "related": [
+            {
+                "smallSource": "Stories/Verazfelt/IMG_8373 small.jpg",
+                "largeSource": "Stories/Verazfelt/IMG_8373 big.jpg"
+            },
+            {
+                "smallSource": "Stories/Verazfelt/IMG_8426 small.jpg",
+                "largeSource": "Stories/Verazfelt/IMG_8426 big.jpg"
+            },
+            {
+                "smallSource": "Stories/Verazfelt/IMG_8370 small.jpg",
+                "largeSource": "Stories/Verazfelt/IMG_8370 big.jpg"
+            },
+            {
+                "smallSource": "Stories/Verazfelt/IMG_7957 small.jpg",
+                "largeSource": "Stories/Verazfelt/IMG_7957 big.jpg"
+            },
+            {
+                "smallSource": "Stories/Verazfelt/IMG_8401a small.jpg",
+                "largeSource": "Stories/Verazfelt/IMG_8401a big.jpg"
+            },
+            {
+                "smallSource": "Stories/Verazfelt/IMG_8418 small.jpg",
+                "largeSource": "Stories/Verazfelt/IMG_8418 big.jpg"
+            }
+        ],
+        "summary": [
+            "Dolor upsum. ",
+            "Да выпей чаю"],
+        "--link": "",
+        "--linkDescription": "",
+        "--description": "",
+        "--banner": "/baner-test.jpeg"
     }
 ]

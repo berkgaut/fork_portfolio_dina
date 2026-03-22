@@ -25,6 +25,8 @@ function App() {
             <Route path="photography/:genre/:id" element={<SinglePhotoProject />} />
             <Route path="photography/not-found" element={<NotFound />} />
             <Route path="/photography/stories/10000" element={<Navigate to="/photography/stories/touch-blekinge" replace />} /> // support for old id '10000'
+            <Route path="/qr/1" element={<Navigate to="/lending/gardening" replace />} />
+            <Route path="/lending/gardening" element={<SinglePhotoProject />} />
             <Route path="animation" element={<Animation />} />
             <Route path="animation/:id" element={<SingleAnimation />} />
             <Route path="animation/not-found" element={<NotFound />} />
